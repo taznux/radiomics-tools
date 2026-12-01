@@ -11,7 +11,7 @@ Radiomics tools
 > work happens in qradiomics.
 >
 > ```bash
-> pip install -e ~/gitRepos/qradiomics   # or: git clone https://github.com/choilab-jefferson/qradiomics
+> pip install qradiomics   # https://github.com/choilab-jefferson/qradiomics
 > qr extract -m manifest.csv -p cardiac-toxicity -o features.csv
 > ```
 
